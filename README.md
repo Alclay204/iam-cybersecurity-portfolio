@@ -30,7 +30,7 @@ Each project focuses on implementing, managing, testing, and documenting identit
 |---|---|---|
 | 01 | [Active Directory Home Lab](https://github.com/Alclay204/01-active-directory-lab) | 🟡 In Progress |
 | 02 | [User Onboarding and Offboarding](https://github.com/Alclay204/02-user-onboarding-offboarding) | ⚪ Planned |
-| 03 | Role-Based Access Control (RBAC) | ⚪ Planned |
+| 03 | [Role-Based Access Control (RBAC)](https://github.com/Alclay204/03-role-based-access-control) | ⚪ Planned |
 | 04 | IAM Access Review and Security Audit | ⚪ Planned |
 | 05 | Privileged Access Management (PAM) | ⚪ Planned |
 
