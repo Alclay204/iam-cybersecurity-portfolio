@@ -1,5 +1,9 @@
 # 🛡️ Identity and Access Management (IAM) Cybersecurity Portfolio
 
+<p align="center">
+  <img src="iam-roadmap.png" alt="IAM Cybersecurity Project Roadmap" width="850">
+</p>
+
 ![Status](https://img.shields.io/badge/Portfolio-In%20Progress-blue)
 ![Projects](https://img.shields.io/badge/Projects-5-gold)
 ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-green)
