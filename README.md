@@ -32,7 +32,7 @@ Each project focuses on implementing, managing, testing, and documenting identit
 | 02 | [User Onboarding and Offboarding](https://github.com/Alclay204/02-user-onboarding-offboarding) | ⚪ Planned |
 | 03 | [Role-Based Access Control (RBAC)](https://github.com/Alclay204/03-role-based-access-control) | ⚪ Planned |
 | 04 | [IAM Access Review and Security Audit](https://github.com/Alclay204/04-iam-access-review-security-audit) | ⚪ Planned |
-| 05 | Privileged Access Management (PAM) | ⚪ Planned |
+| 05 | [Privileged Access Management (PAM)](https://github.com/Alclay204/05-privileged-access-management) | ⚪ Planned |
 
 ## 🛠️ Technologies and Tools
 
